@@ -22,6 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "leiOhm"
+rootProject.name = "Tp01-DDM"
 include(":app")
- 
